@@ -1,6 +1,4 @@
-# MedGuard — 防禦醫療影像 AI 隱藏式提示詞注入的安全閘道
-
-**A Security Gateway against Hidden Prompt Injection in Medical Imaging AI**
+# MedGuard — A Security Gateway against Hidden Prompt Injection in Medical Imaging AI
 
 資訊安全原理與實務 期末專題｜組員：陳立亘（R12945052）、蔡承恩（B11401140）
 
